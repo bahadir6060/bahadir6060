@@ -19,7 +19,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="30"/> Hakkımda
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="290" alt="Kodlama"/>
+<img align="right" src="./hacker.jpg" width="260" alt="Siber Güvenlik"/>
 
 Bayburt Üniversitesi **Bilgisayar Programcılığı** 2. sınıf öğrencisiyim. **Ağ sistemleri**, **siber saldırı ve savunma teknikleri**, **web programlama** ve **uygulama geliştirme** alanlarında teknik yetkinliklerimi gerçek projelerle pekiştiriyorum.
 
