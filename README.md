@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2540,50:1E88E5,100:00E5FF&height=240&section=header&text=Bahad%C4%B1r%20Somuncu&fontSize=52&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=A%C4%9F%20Sistemleri%20%E2%80%A2%20Siber%20G%C3%BCvenlik%20%E2%80%A2%20Web%20%26%20Yaz%C4%B1l%C4%B1m%20Geli%C5%9Ftirme&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2540,50:1E88E5,100:00E5FF&height=240&section=header&text=Bahad%C4%B1r%20Somuncu&fontSize=52&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=Web%20Tasar%C4%B1m%20%E2%80%A2%20Siber%20Sald%C4%B1r%C4%B1%20ve%20G%C3%BCvenlik%20%E2%80%A2%20Bilgisayar%20Programc%C4%B1l%C4%B1%C4%9F%C4%B1&descAlignY=58&descSize=18" width="100%"/>
 
-<a href="https://github.com/bahadir6060"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=700&color=00B4FF&center=true&vCenter=true&width=720&lines=Merhaba+D%C3%BCnya!+%F0%9F%91%8B;A%C4%9F+Sistemleri+%26+Siber+G%C3%BCvenlik+%F0%9F%94%90;Web+Programlama+%26+PHP+%F0%9F%8C%90;Mobil+%26+Form+Uygulamalar%C4%B1+%F0%9F%92%BB;Kod+yaz%C4%B1yorum%2C+%C3%B6%C4%9Freniyorum%2C+geli%C5%9Fiyorum+%F0%9F%9A%80" alt="Yazı animasyonu"/></a>
+<a href="https://github.com/bahadir6060"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=700&color=00B4FF&center=true&vCenter=true&width=720&lines=Merhaba+D%C3%BCnya!+%F0%9F%91%8B;Siber+Sald%C4%B1r%C4%B1+ve+G%C3%BCvenlik+%F0%9F%94%90;Web+Tasar%C4%B1m+%E2%80%A2+A%C4%9F+Sistemleri+%F0%9F%8C%90;Bilgisayar+Programc%C4%B1l%C4%B1%C4%9F%C4%B1+%F0%9F%92%BB;Kod+yaz%C4%B1yorum%2C+%C3%B6%C4%9Freniyorum%2C+geli%C5%9Fiyorum+%F0%9F%9A%80" alt="Yazı animasyonu"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=bahadir6060&label=Profil%20G%C3%B6r%C3%BCnt%C3%BClenme&color=1E88E5&style=for-the-badge" alt="Profil görüntülenme"/>
 <img src="https://img.shields.io/github/followers/bahadir6060?label=Takip%C3%A7i&style=for-the-badge&color=00B4FF&logo=github&logoColor=white" alt="Takipçi"/>
